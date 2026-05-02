@@ -1,0 +1,267 @@
+/* Read loop — Violet theme */
+:root {
+    --rl-purple-950: #1f103f;
+    --rl-purple-900: #2a1460;
+    --rl-purple-800: #4b1f8a;
+    --rl-purple-700: #6a2bbf;
+    --rl-purple-600: #7f39d6;
+    --rl-purple-500: #9551e6;
+    --rl-purple-400: #b079f2;
+    --rl-purple-300: #c9a4fa;
+    --rl-purple-100: #efe6ff;
+    --rl-purple-50: #f8f2ff;
+
+    --bf-primary: var(--rl-purple-600);
+    --bf-primary-dark: var(--rl-purple-800);
+    --bf-accent: var(--rl-purple-400);
+
+    /* Bootstrap 5 — primary بنفسجي */
+    --bs-primary: #7f39d6;
+    --bs-primary-rgb: 127, 57, 214;
+    --bs-link-color: #6a2bbf;
+    --bs-link-hover-color: #4b1f8a;
+    --bs-focus-ring-color: rgba(127, 57, 214, 0.35);
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--rl-purple-50);
+    background-image: linear-gradient(180deg, #faf5ff 0%, #f3e9ff 45%, #ece0ff 100%);
+}
+
+main {
+    flex: 1;
+}
+
+.navbar-readloop {
+    background: linear-gradient(135deg, var(--rl-purple-700) 0%, var(--rl-purple-800) 45%, var(--rl-purple-900) 100%) !important;
+    box-shadow: 0 0.25rem 1rem rgba(75, 31, 138, 0.35);
+}
+
+.navbar-readloop .navbar-brand,
+.navbar-readloop .nav-link {
+    color: rgba(255, 255, 255, 0.95) !important;
+}
+
+.navbar-readloop .nav-link:hover,
+.navbar-readloop .nav-link:focus {
+    color: #fff !important;
+}
+
+.navbar-readloop .nav-link.active {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+.navbar-readloop .dropdown-menu {
+    border: none;
+    box-shadow: 0 0.5rem 1rem rgba(46, 16, 100, 0.15);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+
+.footer-readloop {
+    background: linear-gradient(180deg, #3a1b75 0%, #210f43 100%) !important;
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.footer-readloop .text-secondary {
+    color: rgba(255, 255, 255, 0.65) !important;
+}
+
+.book-card-cover {
+    height: 220px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.star-rating input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+}
+
+.star-rating label {
+    cursor: pointer;
+    font-size: 1.75rem;
+    color: #dee2e6;
+    margin-right: 0.15rem;
+    transition: color 0.15s ease;
+}
+
+.star-rating input[type="radio"]:checked ~ label,
+.star-rating label:hover,
+.star-rating label:hover ~ label {
+    color: #ffc107;
+}
+
+.star-rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+}
+
+.pdf-reader {
+    min-height: 70vh;
+    border: 1px solid var(--rl-purple-100);
+    border-radius: 0.375rem;
+}
+
+/* أزرار تحذير التقييم تتماشى مع البنفسجي */
+.btn-outline-warning {
+    --bs-btn-color: var(--rl-purple-700);
+    --bs-btn-border-color: var(--rl-purple-400);
+    --bs-btn-hover-bg: var(--rl-purple-600);
+    --bs-btn-hover-border-color: var(--rl-purple-600);
+    --bs-btn-hover-color: #fff;
+}
+
+/* شارة نوع المستخدم */
+.badge-role-readloop {
+    background-color: var(--rl-purple-600) !important;
+    color: #fff !important;
+}
+
+/* صفحة تسجيل الدخول — اسم الموقع */
+.brand-readloop {
+    color: var(--rl-purple-800) !important;
+    letter-spacing: -0.03em;
+}
+
+/* بطاقات */
+.card {
+    border-color: rgba(124, 58, 237, 0.12);
+}
+
+.border-bottom {
+    border-color: rgba(124, 58, 237, 0.12) !important;
+}
+
+.page-header-readloop {
+    background: linear-gradient(180deg, #ffffff 0%, var(--rl-purple-50) 100%);
+}
+
+/* توحيد كامل الواجهات على درجات البنفسجي */
+.bg-primary {
+    background: linear-gradient(135deg, #8f4be0 0%, #5a249e 100%) !important;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--rl-purple-600);
+    --bs-btn-border-color: var(--rl-purple-600);
+    --bs-btn-hover-bg: var(--rl-purple-700);
+    --bs-btn-hover-border-color: var(--rl-purple-700);
+    --bs-btn-active-bg: var(--rl-purple-800);
+    --bs-btn-active-border-color: var(--rl-purple-800);
+}
+
+.btn-secondary,
+.btn-outline-secondary {
+    --bs-btn-color: var(--rl-purple-700);
+    --bs-btn-border-color: var(--rl-purple-300, #c4b5fd);
+    --bs-btn-hover-bg: var(--rl-purple-600);
+    --bs-btn-hover-border-color: var(--rl-purple-600);
+    --bs-btn-hover-color: #fff;
+}
+
+.text-muted {
+    color: #6b5a97 !important;
+}
+
+.table-light,
+.table-light > th,
+.table-light > td {
+    --bs-table-bg: #f5edff;
+    --bs-table-striped-bg: #efe3ff;
+    --bs-table-hover-bg: #e8d8ff;
+    color: #45206f;
+}
+
+.table {
+    --bs-table-border-color: #dfd1ff;
+}
+
+.list-group-item {
+    background-color: #fcfaff;
+    border-color: #e6dbff;
+}
+
+.form-control,
+.form-select {
+    border-color: #d9c7ff;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rl-purple-500);
+    box-shadow: 0 0 0 0.2rem rgba(139, 92, 246, 0.2);
+}
+
+.alert-success {
+    background-color: #f3e9ff;
+    border-color: #dfc8ff;
+    color: #54238a;
+}
+
+.alert-danger {
+    background-color: #f6ebff;
+    border-color: #e8d2ff;
+    color: #6829a6;
+}
+
+.alert-light {
+    background-color: #f8f4ff;
+    border-color: #e4d8ff;
+    color: #4a3570;
+}
+
+.theme-toggle-btn {
+    border: none;
+    background: rgba(255, 255, 255, 0.95);
+    color: var(--rl-purple-800);
+    font-weight: 600;
+}
+
+[data-theme="dark"] body {
+    background-color: #130a26;
+    background-image: linear-gradient(180deg, #1b0f36 0%, #11081f 100%);
+    color: #ede9fe;
+}
+
+[data-theme="dark"] .card,
+[data-theme="dark"] .list-group-item,
+[data-theme="dark"] .table,
+[data-theme="dark"] .dropdown-menu,
+[data-theme="dark"] .form-control,
+[data-theme="dark"] .form-select {
+    background-color: #261545;
+    color: #ede9fe;
+    border-color: #5c3b8d;
+}
+
+[data-theme="dark"] .table-light,
+[data-theme="dark"] .table-light > th,
+[data-theme="dark"] .table-light > td {
+    --bs-table-bg: #311c56;
+    --bs-table-striped-bg: #3a2365;
+    --bs-table-hover-bg: #452b74;
+    color: #e9ddff;
+}
+
+[data-theme="dark"] .text-muted {
+    color: #bca8e8 !important;
+}
+
+[data-theme="dark"] .page-header-readloop {
+    background: linear-gradient(180deg, #251a40 0%, #1d1432 100%);
+}
+
+[data-theme="dark"] .btn-light.theme-toggle-btn {
+    background: #3a2a5f;
+    color: #fff;
+}
